@@ -1,1 +1,1 @@
-Texto final com o conflito resolvido
+// Codigo corrigido e pronto para producao
